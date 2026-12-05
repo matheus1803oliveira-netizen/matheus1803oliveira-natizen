@@ -6,13 +6,18 @@ Estudante de Bacharelado em Inteligência Artificial na UEMA · São Luís, Bras
 
 <p align="center">
   <a href="LINK_DO_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/SEU_USUARIO?tab=repositories"><img src="https://img.shields.io/badge/Projetos-181717?style=flat&logo=github&logoColor=white"/></a>
 </p>
 
 ## Sobre mim
 
-Sou estudante de Bacharelado em Inteligência Artificial na Universidade Estadual do Maranhão (UEMA).
+<img src="banner.png" alt="Banner" width="100%"/>
 
-Gosto de aprender novas ferramentas e colocar o que estudo em prática por meio de projetos. Este GitHub reúne meus projetos, estudos e um pouco da minha evolução como desenvolvedor.
+Sou estudante de Bacharelado em Inteligência Artificial na UEMA e tenho interesse em Inteligência Artificial, Python e Desenvolvimento Web.
+
+Gosto de explorar diferentes áreas da tecnologia, aprender novas ferramentas e colocar meus conhecimentos em prática por meio de projetos. Atualmente, estou construindo minha base técnica e descobrindo os caminhos que quero seguir dentro da computação.
+
+Este GitHub reúne meus projetos, estudos e um pouco da minha evolução como desenvolvedor.
 
 ## Tecnologias e ferramentas
 
@@ -23,16 +28,25 @@ Gosto de aprender novas ferramentas e colocar o que estudo em prática por meio 
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
+*Ferramentas*
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+
 ## Atualmente estudando
 
-Inteligência Artificial Python Desenvolvimento web
+Inteligência artificial Python Desenvolvimento web
 
 ## Projetos em destaque
 
 | *Nome do projeto 1* | *Nome do projeto 2* |
 |---|---|
-| Descrição curta do que faz. | Descrição curta do que faz. |
+| Descrição curta do que o projeto faz. | Descrição curta do que o projeto faz. |
 | Python | HTML · CSS · JavaScript |
+
+## Atividade no GitHub
+
+![Atividade](https://ghchart.rshah.org/SEU_USUARIO)
 
 ## Idiomas
 
@@ -40,7 +54,9 @@ Inteligência Artificial Python Desenvolvimento web
 
 ## Vamos nos conectar?
 
-Estou aberto a trocar ideias e conhecer novos projetos na área de tecnologia.
+<p align="center">
+Estou aberto a trocar ideias, conhecer novos projetos e conversar sobre oportunidades na área de tecnologia.
+</p>
 
 <p align="center">
   <a href="LINK_DO_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
