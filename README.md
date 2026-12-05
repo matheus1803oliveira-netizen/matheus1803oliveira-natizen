@@ -11,7 +11,7 @@ Estudante de Inteligência Artificial na UEMA · São Luís, Brasil
 
 ## Sobre mim
 
-<img src="foto.png" alt="Ilustração de um dev na frente do computador" width="100%">
+<img src="WhatsApp%20Image%202026-12-05%20at%2009.50.55.jpeg" alt="Ilustração de um dev na frente do computador" width="100%">
 
 Sou estudante de Inteligência Artificial na UEMA, no 2º período, e tenho interesse em IA e desenvolvimento de software.
 
