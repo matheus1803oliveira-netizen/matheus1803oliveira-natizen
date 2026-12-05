@@ -1,4 +1,4 @@
-<h1 align="center">Theo [Sobrenome]</h1>
+<h1 align="center">Matheus Oliveira [Sobrenome]</h1>
 
 <p align="center">
 Estudante de Bacharelado em Inteligência Artificial na UEMA · São Luís, Brasil
