@@ -46,6 +46,10 @@ Trilha de desenvolvimento mobile pelo **Trilha Inova Maranhão**.
 |---|---|
 | **[Trilhas Hortifruti](https://github.com/matheus1803oliveira-netizen/trilhas-hortifruti)**<br>Projeto desenvolvido nas trilhas de desenvolvimento.<br><br>`HTML · CSS · JavaScript` | **[Quiz dos Campeões](https://github.com/matheus1803oliveira-netizen/quiz-dos-campeoes-dart)**<br>Quiz sobre os campeões da Copa do Mundo, feito em Dart durante o curso de desenvolvimento mobile.<br><br>`Dart` |
 
+## Atividade no GitHub
+
+<img src="https://ghchart.rshah.org/4B3F72/matheus1803oliveira-netizen" alt="Gráfico de atividade no GitHub" width="100%">
+
 ## Idiomas
 
 **Português** — Nativo · **Inglês** — Básico
